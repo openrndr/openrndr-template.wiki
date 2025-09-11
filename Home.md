@@ -14,7 +14,7 @@ If trying to run an openrndr-template program inside IntelliJ Idea on an ARM Mac
 
 it is possible that Idea is using the wrong Java JDK. To fix it:
 
-- In IDea, go to File > Project Structure
+- In Idea, go to File > Project Structure
 - Click on the dropdown next to SDK
 - Click on Download JDK
 - Choose a recent JDK for example from Vendor: Eclipse Temurin
