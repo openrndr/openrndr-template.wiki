@@ -23,9 +23,11 @@ it is possible that Idea is using the wrong Java JDK. To fix it:
 
 # Updating the template from <= 0.4.5 to >=0.5.0
 
-In the `openrndr-template` using `openrndr` / `orx` v0.5.0 or higher, `build.gradle.kts` has been greatly simplified and configuration settings have moved around. To migrate the project follow these steps:
+Template updates are usually trivial, but with `openrndr-template` switching to `openrndr` / `orx` v0.5.0 or higher the `build.gradle.kts` has been greatly simplified and the folder structure has changed. 
 
-0. Either back up your project or commit all changes locally so you can revert in case something goes wrong.
+By following these steps you should be able to update in a moment:
+
+0. Either back up your project (zip the folder) or commit all changes locally to git so you can easily undo if something goes wrong.
 1. Note down:
   - From `settings.gradle.kts`:
     - `rootProject.name`
