@@ -20,3 +20,35 @@ it is possible that Idea is using the wrong Java JDK. To fix it:
   - Choose a recent JDK for example from Vendor: Eclipse Temurin
   - Click `Download`
 - Close the dialog, wait for re-indexing and try running the program again.
+
+# Updating the template from <= 0.4.5 to >=0.5.0
+
+In the `openrndr-template` using `openrndr` / `orx` v0.5.0 or higher, `build.gradle.kts` has been greatly simplified and configuration settings have moved around. To migrate the project follow these steps:
+
+0. Either back up your project or commit all changes locally so you can revert in case something goes wrong.
+1. Note down:
+  - From `settings.gradle.kts`:
+    - `rootProject.name`
+  - From `build.gradle.kts`:
+    - `group`
+    - `version`
+    - `applicationMainClass`
+    - used orx'es that are not part of the [basic bundle](https://github.com/openrndr/orx/blob/feature-variants/orx-module-catalog/build.gradle.kts#L77).
+    - custom dependencies you added to your project
+2. Clone the `openrndr-template`, switch to the `next-version` branch and copy the following files/folders to the project you are updating:
+  - `buildSrc/`
+  - `gradle/`
+  - `build.gradle.kts`
+  - `gradle.properties`
+  - `gradlew`
+  - `gradlew.bat`
+  - `settings.gradle.kts`
+3. Re-apply your project customizations from step 1:
+  - open `gradle.properties` and based on what you noted down, update:
+    - `project.name`
+    - `project.group`
+    - `project.version`
+    - `applicationMainCLass`
+  - `build.gradle.kts`
+    - add used orx'es that are not part of the basic bundle with `implementation(orx.???)`
+    - add custom dependencies you added to your project
