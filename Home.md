@@ -23,7 +23,7 @@ it is possible that Idea is using the wrong Java JDK. To fix it:
 
 # Updating the template from <= 0.4.5 to >=0.5.0
 
-Template updates are usually trivial, but with `openrndr-template` switching to `openrndr` / `orx` v0.5.0 or higher the `build.gradle.kts` has been greatly simplified and the folder structure has changed. 
+Template updates are usually trivial, but with `openrndr-template` switching to `openrndr` / `orx` v0.5.0 or higher `build.gradle.kts` has been greatly simplified and the folder structure changed. 
 
 By following these steps you should be able to update in a moment:
 
