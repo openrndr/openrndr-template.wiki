@@ -54,3 +54,23 @@ By following these steps you should be able to update in a moment:
   - `build.gradle.kts`
     - add used orx'es that are not part of the basic bundle with `implementation(orx.???)`
     - add custom dependencies you added to your project
+
+# Using openrndr and orx 0.5.0-SNAPSHOT
+
+If you are building openrndr and orx locally and want to use them in an `openrndr-template` (`next-version` branch), open `build.gradle.kts` and replace 
+
+```gradle
+dependencies {
+    implementation(openrndr.application)
+    implementation(openrndr.draw)
+```
+
+with
+
+```gradle
+dependencies {
+    implementation(openrndr.bundles.basic)
+    runtimeOnly(openrndr.bundles.runtime.glfw)
+```
+
+then reload gradle. At some point this will be merged and no longer necessary.
