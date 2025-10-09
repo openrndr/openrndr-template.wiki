@@ -55,22 +55,10 @@ By following these steps you should be able to update in a moment:
     - add used orx'es that are not part of the basic bundle with `implementation(orx.???)`
     - add custom dependencies you added to your project
 
-# Using openrndr and orx 0.5.0-SNAPSHOT
+# Repository branches
 
-If you are building openrndr and orx locally and want to use them in an `openrndr-template` (`next-version` branch), open `build.gradle.kts` and replace 
+There are 3 main branches in this repository:
 
-```gradle
-dependencies {
-    implementation(openrndr.application)
-    implementation(openrndr.draw)
-```
-
-with
-
-```gradle
-dependencies {
-    implementation(openrndr.bundles.basic)
-    runtimeOnly(openrndr.bundles.runtime.glfw)
-```
-
-then reload gradle. At some point this will be merged and no longer necessary.
+- [master](https://github.com/openrndr/openrndr-template/tree/master): uses the latest stable releases of openrndr and orx.
+- [next-version](https://github.com/openrndr/openrndr-template/tree/next-version): uses the latest alpha / beta releases of openrndr and orx.
+- [snapshot](https://github.com/openrndr/openrndr-template/tree/snapshot): uses locally built, unreleased versions of openrndr and orx to test coming features or for development.
