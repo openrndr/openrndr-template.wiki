@@ -36,7 +36,8 @@ By following these steps you should be able to update in a moment:
     - `version`
     - `applicationMainClass`
     - used orx'es that are not part of the [basic bundle](https://github.com/openrndr/orx/blob/feature-variants/orx-module-catalog/build.gradle.kts#L77).
-    - custom dependencies you added to your project
+    - custom `dependencies { }` you added to your project
+    - custom `repositories { }` you added to your project
 2. Clone the `openrndr-template`, switch to the `next-version` branch and copy the following files/folders to the project you are updating:
   - `buildSrc/`
   - `gradle/`
