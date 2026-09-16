@@ -58,8 +58,4 @@ By following these steps you should be able to update in a moment:
 
 # Repository branches
 
-There are 3 main branches in this repository:
-
-- [master](https://github.com/openrndr/openrndr-template/tree/master): uses the latest stable releases of openrndr and orx.
-- [next-version](https://github.com/openrndr/openrndr-template/tree/next-version): uses the latest alpha / beta releases of openrndr and orx.
-- [snapshot](https://github.com/openrndr/openrndr-template/tree/snapshot): uses locally built, unreleased versions of openrndr and orx to test coming features or for development.
+The old `master`, `next-version` and `snapshot` branches have all been merged. Read the [README](https://github.com/openrndr/openrndr-template#properties) for how to run snapshot versions.
